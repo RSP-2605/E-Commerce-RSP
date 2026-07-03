@@ -1,0 +1,853 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "Vlog Life Admin",
+      "email": "vloglife643@gmail.com",
+      "role": "Admin",
+      "addresses": [
+        {
+          "id": "addr-admin",
+          "title": "Corporate Headquarters",
+          "fullName": "Vlog Life Corp",
+          "street": "100 Infinite Loop, Building 3",
+          "city": "Cupertino",
+          "state": "CA",
+          "postalCode": "95014",
+          "country": "United States",
+          "phone": "+14085550190",
+          "isDefault": true
+        }
+      ],
+      "wishlist": [],
+      "compareList": [],
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "cust-1",
+      "name": "John Customer",
+      "email": "customer@nexcart.com",
+      "role": "Customer",
+      "addresses": [
+        {
+          "id": "addr-1",
+          "title": "Home Sweet Home",
+          "fullName": "John Customer",
+          "street": "123 Meadow Lane",
+          "city": "New York",
+          "state": "NY",
+          "postalCode": "10001",
+          "country": "United States",
+          "phone": "+15551234567",
+          "isDefault": true
+        }
+      ],
+      "wishlist": [
+        "prod-1",
+        "prod-5"
+      ],
+      "compareList": [],
+      "createdAt": "2026-06-01T12:00:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Apple iPhone 15 Pro Max",
+      "description": "Forged in titanium and featuring the groundbreaking A17 Pro chip, a customizable Action button, and the most powerful iPhone camera system ever.",
+      "categoryId": "electronics",
+      "brandId": "apple",
+      "price": 1199,
+      "oldPrice": 1299,
+      "images": [
+        "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop&q=80"
+      ],
+      "rating": 4.8,
+      "ratingCount": 142,
+      "specs": [
+        {
+          "name": "Processor",
+          "value": "A17 Pro Chip with 6-core GPU"
+        },
+        {
+          "name": "Camera",
+          "value": "48MP Main, Ultra Wide, and 5x Telephoto"
+        },
+        {
+          "name": "Material",
+          "value": "Aerospace-grade Titanium design"
+        },
+        {
+          "name": "Display",
+          "value": "6.7-inch Super Retina XDR OLED"
+        }
+      ],
+      "sku": "AAPL-IP15PM-256-TI",
+      "stock": 24,
+      "sizes": [
+        "128GB",
+        "256GB",
+        "512GB",
+        "1TB"
+      ],
+      "colors": [
+        "Natural Titanium",
+        "Blue Titanium",
+        "White Titanium",
+        "Black Titanium"
+      ],
+      "tags": [
+        "smartphone",
+        "mobile",
+        "ios",
+        "ios17",
+        "titanium"
+      ],
+      "isFeatured": true,
+      "hasVariants": true,
+      "faqs": [
+        {
+          "question": "Is the charger included in the box?",
+          "answer": "No, Apple only includes a USB-C charging cable in the box to support environmental goals. Adapters are sold separately."
+        },
+        {
+          "question": "What is the titanium build advantage?",
+          "answer": "Titanium is lighter and stronger than previous stainless steel designs, making this the lightest Pro model iPhone ever while maintaining excellent structural integrity."
+        }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "name": "Apple MacBook Pro 14\" M3",
+      "description": "The ultimate portable powerhouse. Powered by the next-generation M3 chip, this laptop delivers stunning speed, up to 22 hours of battery life, and a brilliant Liquid Retina XDR display.",
+      "categoryId": "electronics",
+      "brandId": "apple",
+      "price": 1599,
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=800&auto=format&fit=crop&q=80"
+      ],
+      "rating": 4.9,
+      "ratingCount": 88,
+      "specs": [
+        {
+          "name": "Processor",
+          "value": "Apple M3 Chip with 8-core CPU"
+        },
+        {
+          "name": "Memory",
+          "value": "8GB / 16GB / 24GB Unified Memory"
+        },
+        {
+          "name": "Storage",
+          "value": "512GB / 1TB SSD"
+        },
+        {
+          "name": "Display",
+          "value": "14.2-inch Liquid Retina XDR"
+        }
+      ],
+      "sku": "AAPL-MBP14M3-512",
+      "stock": 12,
+      "sizes": [
+        "512GB SSD",
+        "1TB SSD"
+      ],
+      "colors": [
+        "Space Gray",
+        "Silver"
+      ],
+      "tags": [
+        "laptop",
+        "computer",
+        "macos",
+        "m3",
+        "creative"
+      ],
+      "isFeatured": true,
+      "hasVariants": true,
+      "faqs": [
+        {
+          "question": "What is the battery life of this MacBook Pro?",
+          "answer": "This MacBook Pro offers up to 22 hours of Apple TV app movie playback or up to 15 hours of wireless web browsing."
+        }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "name": "Nike Air Max Pulse Premium",
+      "description": "The Air Max Pulse pulls inspiration from the London music scene, bringing an underground touch to the iconic Air Max line. Texturised leather wraps above a point-loaded Air unit for top-tier comfort.",
+      "categoryId": "apparel",
+      "brandId": "nike",
+      "price": 150,
+      "oldPrice": 180,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&auto=format&fit=crop&q=80"
+      ],
+      "rating": 4.6,
+      "ratingCount": 310,
+      "specs": [
+        {
+          "name": "Cushioning",
+          "value": "Point-loaded Nike Air system"
+        },
+        {
+          "name": "Upper Material",
+          "value": "Breathable textile with leather overlays"
+        },
+        {
+          "name": "Style",
+          "value": "London Underground / Streetwear"
+        }
+      ],
+      "sku": "NIKE-AMP-BLK-10",
+      "stock": 45,
+      "sizes": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "colors": [
+        "Anthracite Black",
+        "Sonic Silver",
+        "Crimson Red"
+      ],
+      "tags": [
+        "shoes",
+        "sneakers",
+        "streetwear",
+        "comfort"
+      ],
+      "isFeatured": true,
+      "hasVariants": true,
+      "faqs": [
+        {
+          "question": "Do these sneakers run true to size?",
+          "answer": "Yes, most customers find the Air Max Pulse runs perfectly true to Nike size specifications."
+        }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "name": "Nike Tech Fleece Windrunner Hoody",
+      "description": "Combining two of our most iconic apparel designs, this full-zip hoodie is crafted from premium, lightweight Tech Fleece, offering warmth without adding unnecessary bulk.",
+      "categoryId": "apparel",
+      "brandId": "nike",
+      "price": 140,
+      "images": [
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=800&auto=format&fit=crop&q=80"
+      ],
+      "rating": 4.5,
+      "ratingCount": 195,
+      "specs": [
+        {
+          "name": "Fabric",
+          "value": "66% Cotton, 34% Polyester Tech Fleece"
+        },
+        {
+          "name": "Pockets",
+          "value": "Zippered sleeve pocket and split kangaroo"
+        },
+        {
+          "name": "Hood",
+          "value": "Adjustable, deep multi-panel hood"
+        }
+      ],
+      "sku": "NIKE-TFW-GY-L",
+      "stock": 60,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Heather Gray",
+        "Obsidian Blue",
+        "Core Black"
+      ],
+      "tags": [
+        "hoodie",
+        "apparel",
+        "sportswear",
+        "fleece",
+        "premium-apparel"
+      ],
+      "isFeatured": false,
+      "hasVariants": true,
+      "faqs": [
+        {
+          "question": "Is Tech Fleece machine washable?",
+          "answer": "Yes, wash cold on a gentle cycle, and lay flat to dry or tumble dry low for maximum fleece longevity."
+        }
+      ]
+    },
+    {
+      "id": "prod-5",
+      "name": "Sony WH-1000XM5 Premium ANC Headphones",
+      "description": "With industry-leading noise cancellation, exceptional sound quality, and crystal-clear hands-free calling, the WH-1000XM5 completely rewrites the rules for distraction-free listening.",
+      "categoryId": "electronics",
+      "brandId": "sony",
+      "price": 399,
+      "oldPrice": 429,
+      "images": [
+        "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80"
+      ],
+      "rating": 4.7,
+      "ratingCount": 520,
+      "specs": [
+        {
+          "name": "ANC",
+          "value": "Auto NC Optimizer with 8 microphones"
+        },
+        {
+          "name": "Driver",
+          "value": "30mm specially designed unit"
+        },
+        {
+          "name": "Battery Life",
+          "value": "Up to 30 hours with ANC enabled"
+        },
+        {
+          "name": "Connection",
+          "value": "Bluetooth 5.2 multipoint pairing"
+        }
+      ],
+      "sku": "SONY-WH1000XM5-BLK",
+      "stock": 5,
+      "sizes": [
+        "Standard"
+      ],
+      "colors": [
+        "Midnight Black",
+        "Platinum Silver",
+        "Navy Blue"
+      ],
+      "tags": [
+        "audio",
+        "headphones",
+        "anc",
+        "wireless",
+        "music"
+      ],
+      "isFeatured": true,
+      "hasVariants": true,
+      "faqs": [
+        {
+          "question": "Does it support wired listening if the battery dies?",
+          "answer": "Yes, a premium 3.5mm stereo connector cable is included in the box for high-res wired listening."
+        }
+      ]
+    },
+    {
+      "id": "prod-6",
+      "name": "Keychron Q1 Max Mechanical Keyboard",
+      "description": "A fully customizable mechanical keyboard with premium double-gasket design, full CNC aluminum body, hot-swappable switches, south-facing RGB, and ultra-smooth typing acoustics.",
+      "categoryId": "electronics",
+      "brandId": "keychron",
+      "price": 199,
+      "images": [
+        "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=80"
+      ],
+      "rating": 4.8,
+      "ratingCount": 64,
+      "specs": [
+        {
+          "name": "Layout",
+          "value": "75% Compact layout"
+        },
+        {
+          "name": "Material",
+          "value": "Full CNC anodized aluminum body"
+        },
+        {
+          "name": "Switches",
+          "value": "Hot-swappable Gateron Jupiter Brown"
+        },
+        {
+          "name": "Acoustics",
+          "value": "Double-gasket silicone shock pads"
+        }
+      ],
+      "sku": "KEYC-Q1M-BRN",
+      "stock": 15,
+      "sizes": [
+        "Barebone",
+        "Fully Assembled"
+      ],
+      "colors": [
+        "Carbon Black",
+        "Retro Shell",
+        "Navy Space"
+      ],
+      "tags": [
+        "keyboard",
+        "custom",
+        "desksetup",
+        "mechanical",
+        "rgb"
+      ],
+      "isFeatured": false,
+      "hasVariants": true,
+      "faqs": [
+        {
+          "question": "Is it compatible with both macOS and Windows?",
+          "answer": "Yes, it has a dedicated physical toggle switch on the back and comes with keycaps for both Mac and Windows layouts."
+        }
+      ]
+    },
+    {
+      "id": "prod-7",
+      "name": "Apple Watch Ultra 2 Titanium",
+      "description": "The ultimate rugged and capable sports watch, featuring a stunning aerospace titanium chassis, double tap gesture, brightest ever Always-On Retina display, and 36-hour athletic battery life.",
+      "categoryId": "accessories",
+      "brandId": "apple",
+      "price": 799,
+      "images": [
+        "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1517502884422-41eaaced0168?w=800&auto=format&fit=crop&q=80"
+      ],
+      "rating": 4.9,
+      "ratingCount": 38,
+      "specs": [
+        {
+          "name": "Chassis",
+          "value": "49mm Aerospace-grade Titanium"
+        },
+        {
+          "name": "Battery",
+          "value": "Up to 36 hours (72 hours on Low Power)"
+        },
+        {
+          "name": "Brightness",
+          "value": "3,000 nits peak display"
+        },
+        {
+          "name": "GPS",
+          "value": "Precision dual-frequency GPS"
+        }
+      ],
+      "sku": "AAPL-WATCHU2-TI",
+      "stock": 18,
+      "sizes": [
+        "Standard 49mm"
+      ],
+      "colors": [
+        "Indigo Loop",
+        "Trail Loop Black",
+        "Ocean Band Orange"
+      ],
+      "tags": [
+        "smartwatch",
+        "apple-watch",
+        "sports",
+        "titanium",
+        "outdoor"
+      ],
+      "isFeatured": true,
+      "hasVariants": true,
+      "faqs": [
+        {
+          "question": "What is the diving depth rating?",
+          "answer": "It is water-resistant up to 100 meters, and certified for recreational scuba diving down to 40 meters with the Depth app."
+        }
+      ]
+    },
+    {
+      "id": "prod-8",
+      "name": "Rolex Oyster Perpetual Submariner",
+      "description": "An archetype of the diver watch, featuring a robust Oystersteel construction, customizable unidirectional rotatable Cerachrom bezel, and a highly precise calibre 3235 automatic chronometer movement.",
+      "categoryId": "accessories",
+      "brandId": "apple",
+      "price": 9400,
+      "oldPrice": 9900,
+      "images": [
+        "https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=800&auto=format&fit=crop&q=80"
+      ],
+      "rating": 4.9,
+      "ratingCount": 15,
+      "specs": [
+        {
+          "name": "Material",
+          "value": "Oystersteel (904L stainless alloy)"
+        },
+        {
+          "name": "Movement",
+          "value": "Perpetual mechanical automatic calibre 3235"
+        },
+        {
+          "name": "Power Reserve",
+          "value": "Approximately 70 hours"
+        },
+        {
+          "name": "Water Resistance",
+          "value": "Waterproof to 300 meters (1,000 feet)"
+        }
+      ],
+      "sku": "RLX-OP-SUB-OYS",
+      "stock": 2,
+      "sizes": [
+        "41mm Case"
+      ],
+      "colors": [
+        "Oystersteel Black",
+        "Green Starbucks"
+      ],
+      "tags": [
+        "watch",
+        "luxury",
+        "automatic",
+        "swiss",
+        "premium"
+      ],
+      "isFeatured": true,
+      "hasVariants": true,
+      "faqs": [
+        {
+          "question": "Is a certificate of authenticity provided?",
+          "answer": "Yes, every luxury Swiss watch includes an official chronometer certification card, warranty manual, and branded leather box."
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "description": "Premium computers, smartphones, and audio gear",
+      "slug": "electronics",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "apparel",
+      "name": "Apparel & Fashion",
+      "description": "Designer apparel, premium shoes and performance wear",
+      "slug": "apparel",
+      "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "accessories",
+      "name": "Premium Accessories",
+      "description": "Luxury watches, leather goods, and tech companions",
+      "slug": "accessories",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "home",
+      "name": "Home & Living",
+      "description": "Modern household appliances and designer workspace tools",
+      "slug": "home",
+      "image": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=500&auto=format&fit=crop&q=80"
+    }
+  ],
+  "brands": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "description": "Think different. Premium design meets peak hardware.",
+      "slug": "apple",
+      "logo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=300&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "description": "Just do it. Iconic sneakers and performance apparel.",
+      "slug": "nike",
+      "logo": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "sony",
+      "name": "Sony",
+      "description": "Premium audio systems and high-end entertainment tech.",
+      "slug": "sony",
+      "logo": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": "keychron",
+      "name": "Keychron",
+      "description": "Exceptional customizable mechanical keyboards for typing bliss.",
+      "slug": "keychron",
+      "logo": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=300&auto=format&fit=crop&q=80"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-1",
+      "userName": "Alexander Mitchell",
+      "rating": 5,
+      "title": "Incredible Titanium Build",
+      "comment": "The weight difference between this and my old 13 Pro is massive! The natural titanium is gorgeous, and the battery life has been outstanding so far.",
+      "verifiedPurchase": true,
+      "createdAt": "2026-06-28T14:20:00Z"
+    },
+    {
+      "id": "rev-2",
+      "productId": "prod-1",
+      "userName": "Sophia Patel",
+      "rating": 4,
+      "title": "Outstanding Camera, Expensive",
+      "comment": "The 5x zoom works flawlessly for travel. My only complaint is the lack of a charging brick at this steep price tag.",
+      "verifiedPurchase": true,
+      "createdAt": "2026-06-15T09:30:00Z"
+    },
+    {
+      "id": "rev-3",
+      "productId": "prod-3",
+      "userName": "Jordan K.",
+      "rating": 5,
+      "title": "Like Walking on Clouds",
+      "comment": "I wear these for everyday urban commuting and walking around London. They look sleek, feel great, and the point-loaded cushion is bouncy!",
+      "verifiedPurchase": true,
+      "createdAt": "2026-07-01T18:45:00Z"
+    },
+    {
+      "id": "rev-4",
+      "productId": "prod-5",
+      "userName": "Emma Watson",
+      "rating": 5,
+      "title": "Silent Bliss",
+      "comment": "Best noise cancelling headphones on the market. Perfect for office environments, study sessions, and airport terminal noise.",
+      "verifiedPurchase": true,
+      "createdAt": "2026-06-20T11:00:00Z"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "NEXWELCOME",
+      "discountType": "percentage",
+      "value": 10,
+      "minCartAmount": 50,
+      "expiryDate": "2027-12-31",
+      "active": true
+    },
+    {
+      "code": "SAVEMORE50",
+      "discountType": "fixed",
+      "value": 50,
+      "minCartAmount": 300,
+      "maxDiscount": 50,
+      "expiryDate": "2027-12-31",
+      "active": true
+    },
+    {
+      "code": "VIPAPPLE",
+      "discountType": "percentage",
+      "value": 5,
+      "minCartAmount": 700,
+      "expiryDate": "2027-12-31",
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1001",
+      "userId": "cust-1",
+      "customerName": "John Customer",
+      "customerEmail": "customer@nexcart.com",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Apple iPhone 15 Pro Max",
+          "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=300&auto=format&fit=crop&q=80",
+          "price": 1199,
+          "quantity": 1,
+          "selectedColor": "Natural Titanium",
+          "selectedSize": "256GB"
+        },
+        {
+          "productId": "prod-3",
+          "name": "Nike Air Max Pulse Premium",
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&auto=format&fit=crop&q=80",
+          "price": 150,
+          "quantity": 1,
+          "selectedColor": "Anthracite Black",
+          "selectedSize": "10"
+        }
+      ],
+      "subtotal": 1349,
+      "discount": 10,
+      "tax": 107.12,
+      "shipping": 15,
+      "total": 1461.12,
+      "status": "Delivered",
+      "paymentDetails": {
+        "id": "pay-101",
+        "method": "Card",
+        "transactionId": "TXN-74819204",
+        "referenceNumber": "REF-RolexSub-002",
+        "status": "Success",
+        "log": "Visa Authorized: Card ending 4111. Auth Code: 83921. Gateway: DummyPaymentService."
+      },
+      "shippingAddress": {
+        "id": "addr-1",
+        "title": "Home Sweet Home",
+        "fullName": "John Customer",
+        "street": "123 Meadow Lane",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10001",
+        "country": "United States",
+        "phone": "+15551234567",
+        "isDefault": true
+      },
+      "createdAt": "2026-06-20T10:14:00Z",
+      "trackingNumber": "TRK-938104829",
+      "timeline": [
+        {
+          "title": "Order Delivered",
+          "description": "Package handed off directly to resident.",
+          "timestamp": "2026-06-23T15:30:00Z"
+        },
+        {
+          "title": "Out for Delivery",
+          "description": "Carrier out for delivery in NY postal area.",
+          "timestamp": "2026-06-23T08:00:00Z"
+        },
+        {
+          "title": "Shipped from Hub",
+          "description": "Transited through logistics center in Elizabeth, NJ.",
+          "timestamp": "2026-06-21T11:45:00Z"
+        },
+        {
+          "title": "Order Processed",
+          "description": "Warehouse picked, packed, and labeled order.",
+          "timestamp": "2026-06-20T14:30:00Z"
+        },
+        {
+          "title": "Order Confirmed",
+          "description": "Payment cleared successfully.",
+          "timestamp": "2026-06-20T10:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ord-1002",
+      "userId": "cust-1",
+      "customerName": "John Customer",
+      "customerEmail": "customer@nexcart.com",
+      "items": [
+        {
+          "productId": "prod-5",
+          "name": "Sony WH-1000XM5 Premium ANC Headphones",
+          "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=300&auto=format&fit=crop&q=80",
+          "price": 399,
+          "quantity": 1,
+          "selectedColor": "Midnight Black",
+          "selectedSize": "Standard"
+        }
+      ],
+      "subtotal": 399,
+      "discount": 0,
+      "tax": 31.92,
+      "shipping": 0,
+      "total": 430.92,
+      "status": "Shipped",
+      "paymentDetails": {
+        "id": "pay-102",
+        "method": "UPI",
+        "transactionId": "TXN-902847291",
+        "referenceNumber": "REF-UPIGate-992",
+        "status": "Success",
+        "log": "UPI Cleared: VPA: john@okaxis. Transaction Reference: 481903829."
+      },
+      "shippingAddress": {
+        "id": "addr-1",
+        "title": "Home Sweet Home",
+        "fullName": "John Customer",
+        "street": "123 Meadow Lane",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10001",
+        "country": "United States",
+        "phone": "+15551234567",
+        "isDefault": true
+      },
+      "createdAt": "2026-07-02T16:45:00Z",
+      "trackingNumber": "TRK-481920491",
+      "timeline": [
+        {
+          "title": "Shipped from Warehouse",
+          "description": "Handed over to carrier for overnight delivery.",
+          "timestamp": "2026-07-03T02:30:00Z"
+        },
+        {
+          "title": "Order Confirmed",
+          "description": "Payment cleared via instant UPI settlement.",
+          "timestamp": "2026-07-02T16:46:00Z"
+        }
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "id": "tkt-1",
+      "userId": "cust-1",
+      "userName": "John Customer",
+      "subject": "Tracking status not updating",
+      "category": "Delivery",
+      "message": "Hi support team, my Sony WH-1000XM5 shows as Shipped but the tracking link does not show details yet on FedEx. Can you please check for me?",
+      "status": "In-Progress",
+      "createdAt": "2026-07-02T22:00:00Z",
+      "replies": [
+        {
+          "senderName": "NexCart System Auto-Responder",
+          "message": "Hello John, your ticket has been successfully logged. Our agent is investigating the transit status with the carrier.",
+          "createdAt": "2026-07-02T22:01:00Z"
+        }
+      ]
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1",
+      "action": "System Initialized",
+      "performedBy": "System Engine",
+      "timestamp": "2026-07-03T00:00:00Z",
+      "details": "Pre-seeded database with electronics, apparel, coupons and initial customer profiles."
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-1",
+      "title": "Welcome to NexCart Premium",
+      "message": "Experience high-performance, seamless shopping styled with precision. Check out our New Arrivals!",
+      "type": "success",
+      "read": false,
+      "createdAt": "2026-07-03T01:00:00Z"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1",
+      "title": "The Titanium Era: Inside the Craftsmanship of Modern Flagships",
+      "excerpt": "Why smartphone makers are shifting away from stainless steel towards aerospace titanium alloys, and what it means for your daily tech usage.",
+      "content": "For years, smartphone manufacturers have relied on aluminum and stainless steel for chassis design. But with recent announcements, the industry is entering the Titanium Era. In this post, we explore how aerospace alloys are treated, machined, and optimized. Titanium offers double the strength-to-weight ratio compared to stainless steel. However, crafting it requires high-precision vacuum smelting and nano-coating layers. The result is a lighter, more tactile device that feels incredibly premium in the palm of your hand, while easily absorbing shock drops.",
+      "author": "Marcus Vance",
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&auto=format&fit=crop&q=80",
+      "category": "Tech Insights",
+      "createdAt": "2026-06-29",
+      "readTime": "4 min"
+    },
+    {
+      "id": "blog-2",
+      "title": "Sneaker Science: Cushioning Innovations Transforming Modern Footwear",
+      "excerpt": "From pressurized air pockets to complex custom foams, we analyze how the latest urban and athletic footwear is designed for long-term comfort.",
+      "content": "Footwear tech is advancing faster than ever. What makes modern sneakers like the Air Max Pulse so comfortable for long walks on hard pavement? It is a blend of mechanical point-loading and chemical foam synthesis. When your heel impacts the ground, the mechanical point-loaded capsule absorbs the initial force, transferring it gracefully into a micro-cellular carrier foam that returns kinetic energy back into your step. In this in-depth guide, we interview foot biomechanics experts to unpack how materials science is reshaping the daily commute.",
+      "author": "Elena Rostova",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop&q=80",
+      "category": "Lifestyle",
+      "createdAt": "2026-07-01",
+      "readTime": "5 min"
+    }
+  ]
+}

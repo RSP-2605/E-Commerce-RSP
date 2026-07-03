@@ -1,0 +1,8 @@
+{
+  "name": "NexCart Premium E-Commerce",
+  "description": "A high-end production-ready e-commerce application featuring complete authentication, interactive product catalog with PLP and PDP, shopping cart, dummy checkout, and a full administrative dashboard with analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
